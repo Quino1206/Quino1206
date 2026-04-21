@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I´m Joaquin H 👋
 
-<!--
-**Quino1206/Quino1206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate student focused on **quantitative finance** and **algorithm trading**.
+I´m interested in systematic trading, market microstructure, and the application of statistics and ML to financial data.
 
-Here are some ideas to get you started:
+## What I work with
+- **Python** - pandas, numpy, statsmodels, matplotlib, alpaca API
+- Backtesting, time-series analysis, statistical modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Developing systematic trading strategies
+- Studying market microstructures and order flow
+
+## Links
+- LinkedIn 
+
+*Open to Quant Research/ Trader/ Developer internships and collaborations*
